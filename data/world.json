@@ -1,71 +1,71 @@
 {
-  "timestamp": "2026-11-29T21:09:33.880Z",
-  "cycle": 553,
+  "timestamp": "2026-11-30T09:16:41.587Z",
+  "cycle": 554,
   "systems": {
     "economy": {
-      "growthRate": -0.00113569101023107,
-      "resources": 16191.219358143635,
-      "tradeVolume": 53.481455786927455,
-      "inflation": 0.0008531840465587557,
-      "employment": 0.7886538714875724,
-      "productivity": 1.3514819091003232,
-      "marketConfidence": 0.09430328338205261
+      "growthRate": 0.00020951255494911273,
+      "resources": 16194.6116218791,
+      "tradeVolume": 90.27771024906494,
+      "inflation": 0,
+      "employment": 0.8156155618105718,
+      "productivity": 1.3520705155813617,
+      "marketConfidence": 0.11903077210872147
     },
     "population": {
       "count": 1000,
-      "growthRate": -0.04681401961989928,
+      "growthRate": -0.04793633537267075,
       "urbanization": 0.99,
-      "happiness": 0.41419027795957697,
-      "educationLevel": 0.37907247207134054,
-      "health": 0.4800133024792056,
-      "diversity": 0.5023177957471632
+      "happiness": 0.3936408516639509,
+      "educationLevel": 0.3786769101213954,
+      "health": 0.4783773102744876,
+      "diversity": 0.5020957941136337
     },
     "technology": {
-      "level": 1.179920576366884e+40,
-      "innovationRate": 0.23913316291142347,
-      "adoptionRate": 0.6931677449215473,
-      "researchInvestment": 2.2116155251248518e+30,
+      "level": 1.4053888575012806e+40,
+      "innovationRate": 0.25462284183835826,
+      "adoptionRate": 0.695566134113852,
+      "researchInvestment": 2.5042375177810376e+30,
       "technologicalGap": 0.05,
       "innovationCapacity": 1,
-      "knowledgeBase": 0.04684176767303813,
+      "knowledgeBase": 1,
       "technologyTree": {
-        "computing": 115835214990466300000,
-        "biotech": 56761098771345990000,
-        "energy": 57929997314113700000,
-        "materials": 65092944556198100000,
-        "transportation": 96060716428442660000
+        "computing": 125259440240359500000,
+        "biotech": 62490174830092600000,
+        "energy": 63011929971565790000,
+        "materials": 70703666821352970000,
+        "transportation": 103033757739234160000
       },
-      "techDebt": 0.24446473242765623,
+      "techDebt": 0.24497263789819132,
       "breakthroughProbability": 0.1,
       "innovation": 0.023420883836519066
     },
     "stability": {
-      "political": 0.05,
-      "social": 0.08058694869387782,
-      "economic": 0.05186887858377017,
-      "overall": 0.07394909810865055,
-      "cohesion": 0.1321639500418339,
+      "political": 0.050087994412163175,
+      "social": 0.08643433949138969,
+      "economic": 0.05,
+      "overall": 0.07556777320486315,
+      "cohesion": 0.13236810236736724,
       "volatility": 0.8,
-      "resilience": 0.18559412778910428,
-      "stressLevel": 0.8832316605254911,
-      "confidenceIndex": 0.12422922296055577,
+      "resilience": 0.1844450412734313,
+      "stressLevel": 0.8657441590106556,
+      "confidenceIndex": 0.14579860983582474,
       "institutionalStrength": 0.1,
-      "publicTrust": 0.14283427161226164
+      "publicTrust": 0.11512299960431316
     },
     "entropy": {
-      "current": 1,
+      "current": 0.9942234062709231,
       "max": 1,
       "rateOfIncrease": 0.01,
       "disorderLevel": 0.95,
       "chaosPotential": 0.95,
       "complexity": 0.95,
       "predictability": 0.05,
-      "orderMaintenance": 0.25490047024781887,
+      "orderMaintenance": 0.26191732541579793,
       "entropySources": {
-        "population": 0.06314179096983821,
-        "technology": 0.18893362684410256,
-        "economy": 0.09612806586404565,
-        "politics": 0.14032031934332298,
+        "population": 0.05851533823342701,
+        "technology": 0.1802582745447975,
+        "economy": 0.10226062900964304,
+        "politics": 0.13807615553408026,
         "environment": 0.04
       },
       "entropySinks": {
@@ -77,39 +77,39 @@
       "phaseTransitionThreshold": 0.8
     },
     "resistance": {
-      "toChange": 0.17728041042522533,
+      "toChange": 0.16604649423190235,
       "toInnovation": 0.05,
-      "toTechnology": 0.0963564678415318,
-      "toExternalInfluence": 0.21468076150602095,
-      "toGovernmentPolicy": 0.5358073732404908,
-      "adaptiveCapacity": 0.060625871021188854,
-      "institutionalRigidity": 0.3170354009901624,
+      "toTechnology": 0.10489454417382581,
+      "toExternalInfluence": 0.2011516910455926,
+      "toGovernmentPolicy": 0.5173993238972054,
+      "adaptiveCapacity": 0.06024829566877579,
+      "institutionalRigidity": 0.3271595461430383,
       "culturalConservatism": null,
       "resistanceNetworks": {
-        "traditionalists": 0.5524422606643906,
+        "traditionalists": 0.5587817501796598,
         "statusQuoPreservers": 0.8,
-        "changeAverseGroups": 0.7926930811361881,
+        "changeAverseGroups": 0.7957769671400317,
         "riskAverseIndividuals": 0.8
       },
       "acceptanceFactors": {
-        "familiarity": 0.29172043695313626,
-        "trust": 0.9321776001653728,
-        "perceivedBenefit": 0.4564230869064306,
-        "socialProof": 0.8458058562633523
+        "familiarity": 0.2823610947838336,
+        "trust": 0.9476792623762567,
+        "perceivedBenefit": 0.44718679245117554,
+        "socialProof": 0.8337634220135322
       },
       "changeThreshold": 0.7,
-      "overall": 0.18866461638658943
+      "overall": 0.18277318463416045
     },
     "legitimacy": {
-      "publicAcceptanceOfMachine": 0.2102162367601737,
+      "publicAcceptanceOfMachine": 0.21601191202497022,
       "trustInAutomation": 0,
-      "ideologicalSplit": 0.29568191229831087,
+      "ideologicalSplit": 0.28930255451114595,
       "institutionalSupport": 1,
       "performanceLegitimacy": 0.5,
-      "overallLegitimacy": 0.46841767673038126,
+      "overallLegitimacy": 0.4711424671040134,
       "legitimacyCrisisThreshold": 0.2,
       "machineInfluenceCap": 0.5,
-      "rebellionRisk": 0.18870457368949328,
+      "rebellionRisk": 0.1867907663533438,
       "legitimacyTrend": [
         0.5518197620670258,
         0.5608037635769766,
@@ -663,7 +663,8 @@
         0.46421607675781096,
         0.46506662002248694,
         0.466298447386766,
-        0.46841767673038126
+        0.46841767673038126,
+        0.4711424671040134
       ],
       "maxTrendLength": 50
     }
@@ -79789,16 +79790,156 @@
         ]
       },
       "timestamp": "2026-11-29T21:09:32.299Z"
+    },
+    {
+      "cycle": 553,
+      "changes": {
+        "economy": {
+          "growthRate": 0.0013452035651801827,
+          "resources": 3.3922637354644394,
+          "tradeVolume": 36.79625446213748,
+          "inflation": -0.0008531840465587557,
+          "employment": 0.026961690322999443,
+          "productivity": 0.0005886064810385339,
+          "marketConfidence": 0.024727488726668856
+        },
+        "population": {
+          "count": 0,
+          "growthRate": -0.0011223157527714689,
+          "urbanization": 0,
+          "happiness": -0.02054942629562606,
+          "educationLevel": -0.0003955619499451113,
+          "health": -0.0016359922047179953,
+          "diversity": -0.00022200163352947833
+        },
+        "technology": {
+          "levelChange": 2.2546828113439656e+39,
+          "innovationRateChange": 0.015489678926934786,
+          "adoptionRateChange": 0.0023983891923047285,
+          "researchInvestmentChange": 2.926219926561858e+29,
+          "technologicalGapChange": 0,
+          "innovationCapacityChange": 0,
+          "knowledgeBaseChange": 0.9531582323269618
+        },
+        "stability": {
+          "politicalChange": 0.00008799441216317261,
+          "socialChange": 0.00584739079751187,
+          "economicChange": -0.0018688785837701685,
+          "overallChange": 0.0016186750962125934,
+          "cohesionChange": 0.0002041523255333355,
+          "volatilityChange": 0,
+          "resilienceChange": -0.0011490865156729702
+        },
+        "entropy": {
+          "entropyChange": -0.0057765937290769065,
+          "rateOfIncreaseChange": 0,
+          "disorderChange": 0,
+          "complexityChange": 0,
+          "predictabilityChange": 0,
+          "orderMaintenanceChange": 0.007016855167979064
+        },
+        "resistance": {
+          "toChangeChange": -0.01123391619332298,
+          "toInnovationChange": 0,
+          "toTechnologyChange": 0.008538076332294003,
+          "toExternalInfluenceChange": -0.013529070460428338,
+          "toGovernmentPolicyChange": -0.018408049343285326,
+          "adaptiveCapacityChange": -0.00037757535241306206,
+          "institutionalRigidityChange": 0.010124145152875907
+        },
+        "legitimacy": {
+          "publicAcceptanceChange": 0.005795675264796518,
+          "trustInAutomationChange": 0,
+          "ideologicalSplitChange": -0.006379357787164919,
+          "institutionalSupportChange": 0,
+          "performanceLegitimacyChange": 0,
+          "overallLegitimacyChange": 0.0027247903736321577,
+          "influenceCapChange": 0,
+          "rebellionRiskChange": -0.0019138073361494867
+        },
+        "timestamp": "2026-11-30T09:16:39.236Z",
+        "cycle": 553,
+        "causalEffects": [
+          {
+            "from": "economy.resources",
+            "to": "population.growthRate",
+            "weight": 0.4,
+            "originalChange": 3.3922637354644394,
+            "propagatedEffect": 1.3569054941857759
+          },
+          {
+            "from": "economy.employment",
+            "to": "population.happiness",
+            "weight": 0.3,
+            "originalChange": 0.026961690322999443,
+            "propagatedEffect": 0.008088507096899832
+          },
+          {
+            "from": "economy.marketConfidence",
+            "to": "population.happiness",
+            "weight": 0.2,
+            "originalChange": 0.024727488726668856,
+            "propagatedEffect": 0.004945497745333771
+          },
+          {
+            "from": "population.count",
+            "to": "economy.resources",
+            "weight": 0.1,
+            "originalChange": 0,
+            "propagatedEffect": 0
+          },
+          {
+            "from": "population.urbanization",
+            "to": "entropy.current",
+            "weight": 0.2,
+            "originalChange": 0,
+            "propagatedEffect": 0
+          },
+          {
+            "from": "population.happiness",
+            "to": "stability.social",
+            "weight": 0.5,
+            "originalChange": -0.02054942629562606,
+            "propagatedEffect": -0.01027471314781303
+          },
+          {
+            "from": "population.educationLevel",
+            "to": "technology.innovationRate",
+            "weight": 0.3,
+            "originalChange": -0.0003955619499451113,
+            "propagatedEffect": -0.00011866858498353338
+          }
+        ],
+        "thresholdViolations": [
+          {
+            "path": "stability.overall",
+            "value": 0.07556777320486315,
+            "threshold": 0.2,
+            "type": "min_violation",
+            "trigger": "stability_collapse"
+          },
+          {
+            "path": "entropy.current",
+            "value": 0.9942234062709231,
+            "threshold": 0.9,
+            "type": "max_violation",
+            "trigger": "entropy_runaway"
+          },
+          {
+            "path": "technology.level",
+            "value": 1.4053888575012806e+40,
+            "threshold": 10,
+            "type": "max_violation",
+            "trigger": "tech_singularity"
+          }
+        ]
+      },
+      "timestamp": "2026-11-30T09:16:39.236Z"
     }
   ],
   "trends": {
     "economy": {
       "growthRate": [
-        {
-          "cycle": 533,
-          "value": 0.0010542754573798175,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0002715944614346778,
@@ -79893,14 +80034,14 @@
           "cycle": 552,
           "value": -0.0013588499735464534,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0013452035651801827,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "resources": [
-        {
-          "cycle": 533,
-          "value": 79.30389067119177,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 84.02169186814899,
@@ -79995,14 +80136,14 @@
           "cycle": 552,
           "value": -18.40912935243432,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 3.3922637354644394,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "tradeVolume": [
-        {
-          "cycle": 533,
-          "value": -25.22097026534979,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -33.70948548947298,
@@ -80097,14 +80238,14 @@
           "cycle": 552,
           "value": -50.8305026891141,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 36.79625446213748,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "inflation": [
-        {
-          "cycle": 533,
-          "value": 0.00413108659217749,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.004014729770660163,
@@ -80199,14 +80340,14 @@
           "cycle": 552,
           "value": -0.0011393149507375078,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0008531840465587557,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "employment": [
-        {
-          "cycle": 533,
-          "value": 0.01348225367762157,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.01010014075129062,
@@ -80301,14 +80442,14 @@
           "cycle": 552,
           "value": 0.02443832783411959,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.026961690322999443,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "productivity": [
-        {
-          "cycle": 533,
-          "value": 0.00030356453707813813,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0009948825781631587,
@@ -80403,14 +80544,14 @@
           "cycle": 552,
           "value": 0.00019305462811081142,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0005886064810385339,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "marketConfidence": [
-        {
-          "cycle": 533,
-          "value": 0.03437275062686328,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.04606541223647048,
@@ -80505,16 +80646,16 @@
           "cycle": 552,
           "value": 0.03350848531576793,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.024727488726668856,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "population": {
       "count": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -80609,14 +80750,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "growthRate": [
-        {
-          "cycle": 533,
-          "value": -0.0008114881532139961,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0005310984808348518,
@@ -80711,14 +80852,14 @@
           "cycle": 552,
           "value": 0.000741521870089433,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0011223157527714689,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "urbanization": [
-        {
-          "cycle": 533,
-          "value": 0.0009241775053466794,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.0003826901405519223,
@@ -80813,14 +80954,14 @@
           "cycle": 552,
           "value": 0.0006468005335114047,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "happiness": [
-        {
-          "cycle": 533,
-          "value": -0.00513513332609733,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.034094333177885794,
@@ -80915,14 +81056,14 @@
           "cycle": 552,
           "value": -0.012745070466857078,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.02054942629562606,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "educationLevel": [
-        {
-          "cycle": 533,
-          "value": 0.0003575916282383407,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0010160024578731441,
@@ -81017,14 +81158,14 @@
           "cycle": 552,
           "value": -0.00011470480375508352,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0003955619499451113,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "health": [
-        {
-          "cycle": 533,
-          "value": 0.006137664173006319,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.010574791619311463,
@@ -81119,14 +81260,14 @@
           "cycle": 552,
           "value": 0.008811749131221291,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0016359922047179953,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "diversity": [
-        {
-          "cycle": 533,
-          "value": -0.000993263739699879,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0003399959468014524,
@@ -81221,16 +81362,16 @@
           "cycle": 552,
           "value": 0.00025834749202402474,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.00022200163352947833,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "technology": {
       "levelChange": [
-        {
-          "cycle": 533,
-          "value": 7.150111455860852e+37,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 9.156766813832285e+37,
@@ -81325,14 +81466,14 @@
           "cycle": 552,
           "value": 1.9210827855502808e+39,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 2.2546828113439656e+39,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "innovationRateChange": [
-        {
-          "cycle": 533,
-          "value": -0.009780952709546598,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.001183664775964155,
@@ -81427,14 +81568,14 @@
           "cycle": 552,
           "value": 0.0035251441373997383,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.015489678926934786,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "adoptionRateChange": [
-        {
-          "cycle": 533,
-          "value": 0.0018415441701913338,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.004861384280482994,
@@ -81529,14 +81670,14 @@
           "cycle": 552,
           "value": 0.003666776530181326,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0023983891923047285,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "researchInvestmentChange": [
-        {
-          "cycle": 533,
-          "value": 2.90585286350623e+28,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 3.2881667136734026e+28,
@@ -81631,15 +81772,15 @@
           "cycle": 552,
           "value": 2.4497738951353607e+29,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 2.926219926561858e+29,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "technologicalGapChange": [
         {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
-        {
           "cycle": 534,
           "value": 0,
           "timestamp": "2026-11-20T21:02:06.710Z"
@@ -81733,15 +81874,15 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "innovationCapacityChange": [
         {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
-        {
           "cycle": 534,
           "value": 0,
           "timestamp": "2026-11-20T21:02:06.710Z"
@@ -81835,14 +81976,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "knowledgeBaseChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -81937,16 +82078,16 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.9531582323269618,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "stability": {
       "politicalChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -82041,14 +82182,14 @@
           "cycle": 552,
           "value": -0.001828244358678295,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.00008799441216317261,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "socialChange": [
-        {
-          "cycle": 533,
-          "value": -0.000890510806482156,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0032191429881175265,
@@ -82143,14 +82284,14 @@
           "cycle": 552,
           "value": 0.0026988312590606606,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.00584739079751187,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "economicChange": [
-        {
-          "cycle": 533,
-          "value": -0.001802553889790906,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0015463551227098207,
@@ -82245,14 +82386,14 @@
           "cycle": 552,
           "value": 0.0018688785837701685,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0018688785837701685,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "overallChange": [
-        {
-          "cycle": 533,
-          "value": 0.003646169017789136,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0051283110530452175,
@@ -82347,14 +82488,14 @@
           "cycle": 552,
           "value": -0.003042451841000493,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0016186750962125934,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "cohesionChange": [
-        {
-          "cycle": 533,
-          "value": 0.0196846826266919,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.009022263727813035,
@@ -82449,14 +82590,14 @@
           "cycle": 552,
           "value": 0.002988243595641149,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0002041523255333355,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "volatilityChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -82551,14 +82692,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "resilienceChange": [
-        {
-          "cycle": 533,
-          "value": -0.0007545757113962825,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.015535974562960964,
@@ -82653,16 +82794,16 @@
           "cycle": 552,
           "value": -0.0004742243064701501,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0011490865156729702,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "entropy": {
       "entropyChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -82757,15 +82898,15 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0057765937290769065,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "rateOfIncreaseChange": [
         {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
-        {
           "cycle": 534,
           "value": 0,
           "timestamp": "2026-11-20T21:02:06.710Z"
@@ -82859,15 +83000,15 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "disorderChange": [
         {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
-        {
           "cycle": 534,
           "value": 0,
           "timestamp": "2026-11-20T21:02:06.710Z"
@@ -82961,14 +83102,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "complexityChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -83063,14 +83204,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "predictabilityChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -83165,14 +83306,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "orderMaintenanceChange": [
-        {
-          "cycle": 533,
-          "value": -0.00394436219690894,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.008950334527916243,
@@ -83267,16 +83408,16 @@
           "cycle": 552,
           "value": 0.014999064027635206,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.007016855167979064,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "resistance": {
       "toChangeChange": [
-        {
-          "cycle": 533,
-          "value": -0.004749238231573277,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.020508933595558554,
@@ -83371,14 +83512,14 @@
           "cycle": 552,
           "value": 0.010032150013861485,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.01123391619332298,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "toInnovationChange": [
-        {
-          "cycle": 533,
-          "value": -0.0027611554908218983,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.0017478752310731704,
@@ -83473,14 +83614,14 @@
           "cycle": 552,
           "value": -0.012026631051512346,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "toTechnologyChange": [
-        {
-          "cycle": 533,
-          "value": 0.009358900300774228,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.019802376482153272,
@@ -83575,14 +83716,14 @@
           "cycle": 552,
           "value": -0.013869928636198639,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.008538076332294003,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "toExternalInfluenceChange": [
-        {
-          "cycle": 533,
-          "value": -0.00754124455779473,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.0029020733414618916,
@@ -83677,14 +83818,14 @@
           "cycle": 552,
           "value": -0.014746405433180204,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.013529070460428338,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "toGovernmentPolicyChange": [
-        {
-          "cycle": 533,
-          "value": 0.012596675509420119,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.018022560722279146,
@@ -83779,14 +83920,14 @@
           "cycle": 552,
           "value": -0.006881515344213773,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.018408049343285326,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "adaptiveCapacityChange": [
-        {
-          "cycle": 533,
-          "value": 0.001442517637145188,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.00542076606195252,
@@ -83881,14 +84022,14 @@
           "cycle": 552,
           "value": -0.008528886523489543,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.00037757535241306206,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "institutionalRigidityChange": [
-        {
-          "cycle": 533,
-          "value": 0.00802854052563301,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.010598130058153077,
@@ -83983,16 +84124,16 @@
           "cycle": 552,
           "value": -0.007965487751904532,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.010124145152875907,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     },
     "legitimacy": {
       "publicAcceptanceChange": [
-        {
-          "cycle": 533,
-          "value": 0.008681255332467191,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.008507630225817853,
@@ -84087,14 +84228,14 @@
           "cycle": 552,
           "value": 0.0059139543518332005,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.005795675264796518,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "trustInAutomationChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -84189,14 +84330,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "ideologicalSplitChange": [
-        {
-          "cycle": 533,
-          "value": -0.009869317920848053,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.006589500168293849,
@@ -84291,14 +84432,14 @@
           "cycle": 552,
           "value": -0.0032037037782849387,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.006379357787164919,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "institutionalSupportChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -84393,14 +84534,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "performanceLegitimacyChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -84495,14 +84636,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "overallLegitimacyChange": [
-        {
-          "cycle": 533,
-          "value": 0.004144177417286343,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0.0034448075901132302,
@@ -84597,14 +84738,14 @@
           "cycle": 552,
           "value": 0.0021192293436152476,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0.0027247903736321577,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "influenceCapChange": [
-        {
-          "cycle": 533,
-          "value": 0,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": 0,
@@ -84699,14 +84840,14 @@
           "cycle": 552,
           "value": 0,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": 0,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ],
       "rebellionRiskChange": [
-        {
-          "cycle": 533,
-          "value": -0.002960795376254405,
-          "timestamp": "2026-11-20T07:59:46.958Z"
-        },
         {
           "cycle": 534,
           "value": -0.0019768500504881714,
@@ -84801,6 +84942,11 @@
           "cycle": 552,
           "value": -0.0009611111334854594,
           "timestamp": "2026-11-29T21:09:32.299Z"
+        },
+        {
+          "cycle": 553,
+          "value": -0.0019138073361494867,
+          "timestamp": "2026-11-30T09:16:39.236Z"
         }
       ]
     }
