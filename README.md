@@ -168,8 +168,8 @@ AI is **not used** to compute economy/population/stability/etc. The only AI call
 4. Monitor cycles in `data/cycles/`
 <!-- START:PROGRESS -->
 ## Simulation Progress
-[██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 6% (568/10000)
-**Current Cycle**: 568 | **Max Total Cycles**: 10000
+[██░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 6% (569/10000)
+**Current Cycle**: 569 | **Max Total Cycles**: 10000
 <!-- END:PROGRESS -->
 <!-- START:CYCLE_STATS -->
 ## Simulation Statistics
@@ -177,10 +177,10 @@ AI is **not used** to compute economy/population/stability/etc. The only AI call
 <details>
 <summary>📊 Current Stats (click to expand)</summary>
 
-- **Current Cycle**: 567
-- **Total Cycles Logged**: 568
-- **World Timestamp**: 2026-12-10T03:51:08.806Z
-- **Machine Timestamp**: 2026-12-10T03:51:09.585Z
+- **Current Cycle**: 568
+- **Total Cycles Logged**: 569
+- **World Timestamp**: 2026-12-11T06:23:49.299Z
+- **Machine Timestamp**: 2026-12-11T06:23:49.701Z
 - **Last Run**: Never
 - **Total Runs**: 0
 
@@ -191,22 +191,22 @@ AI is **not used** to compute economy/population/stability/etc. The only AI call
 <details>
 <summary>🌍 World Systems Status (click to expand)</summary>
 
-- **Economy Resources**: 16127.82
+- **Economy Resources**: 16132.30
 - **Population Count**: 1,000
-- **Technology Level**: 1.5184082619572307e+41
+- **Technology Level**: 1.8403371993701307e+41
 - **Overall Stability**: 0.07
-- **Entropy Level**: 0.85
-- **Legitimacy Level**: 0.48
+- **Entropy Level**: 0.79
+- **Legitimacy Level**: 0.49
 
 </details>
 
 <details>
 <summary>🤖 Machine Intelligence Status (click to expand)</summary>
 
-- **Belief Confidence**: 0.34
+- **Belief Confidence**: 0.31
 - **Exploration Tendency**: 0.80
-- **Prediction Accuracy**: 0.34
-- **Self Awareness**: 0.71
+- **Prediction Accuracy**: 0.35
+- **Self Awareness**: 0.73
 - **Knowledge Decay**: 0.100
 
 </details>
@@ -214,20 +214,20 @@ AI is **not used** to compute economy/population/stability/etc. The only AI call
 <details>
 <summary>📝 Latest Cycle Summary (click to expand)</summary>
 
-- **Latest Summary File**: `data/cycles/summaries/cycle-0567.md`
+- **Latest Summary File**: `data/cycles/summaries/cycle-0568.md`
 
 ## Key Events
-Economy resources changed significantly: 4.4852
-- Economy tradeVolume changed significantly: -26.6358
-- Technology levelChange changed significantly: 3.219289374129001e+40
-- Technology researchInvestmentChange changed significantly: 1.8849218430655324e+30
-- Machine intervention in technology: {"innovation":0.024431269911575293,"knowledgeBase":0.048862539823150586}
+Economy resources changed significantly: 12.3443
+- Economy tradeVolume changed significantly: 19.8460
+- Technology levelChange changed significantly: 3.8778636205469948e+40
+- Technology researchInvestmentChange changed significantly: 2.209160441063787e+30
+- Technology knowledgeBaseChange changed significantly: 0.9511
 
 ## AI Analysis
 AI analysis failed to generate. Reason: Request failed with status code 402
 
 ---
-*Generated at 2026-12-11T06:23:48.977Z*
+*Generated at 2026-12-12T06:23:18.918Z*
 
 </details>
 <!-- END:CYCLE_STATS -->
